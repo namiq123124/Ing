@@ -2,7 +2,7 @@ from flask import Flask, redirect, render_template, request, session, url_for
 from connect_database import connect_database
 
 app = Flask(__name__, template_folder="templates", static_folder="static")
-app.config["SECRET_KEY"] = "change-this-to-a-long-random-secret-key"
+app.config["SECRET_KEY"] = "123ABC"
 
 
 def get_user(username, password):
